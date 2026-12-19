@@ -1,0 +1,1 @@
+{"version":3,"file":"errorHandler.d.ts","sourceRoot":"","sources":["../../src/middleware/errorHandler.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,cAAc,EAAE,YAAY,EAAE,MAAM,SAAS,CAAC;AAEvD,wBAAgB,YAAY,CAC1B,KAAK,EAAE,GAAG,EACV,OAAO,EAAE,cAAc,EACvB,KAAK,EAAE,YAAY,6RA8BpB"}
