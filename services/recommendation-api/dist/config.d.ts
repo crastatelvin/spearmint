@@ -1,0 +1,34 @@
+export declare const env: {
+    readonly NODE_ENV: string;
+    readonly PORT: number;
+    readonly HOST: string;
+    readonly LOG_LEVEL: string;
+    readonly GROQ_API_KEY: string;
+    readonly OPENAI_API_KEY: string;
+    readonly TOGETHER_API_KEY: string;
+    readonly EMBEDDING_PROVIDER: string;
+    readonly EMBEDDING_MODEL: string;
+    readonly EMBEDDING_DIM: number;
+    readonly DATABASE_URL: string;
+    readonly PG_HOST: string;
+    readonly PG_PORT: number;
+    readonly PG_USER: string;
+    readonly PG_PASSWORD: string;
+    readonly PG_DATABASE: string;
+    readonly REDIS_URL: string;
+    readonly CLERK_SECRET_KEY: string;
+    readonly CLERK_PUBLISHABLE_KEY: string;
+    readonly JWT_ISSUER: string;
+    readonly JWT_AUDIENCE: string;
+    readonly STRIPE_SECRET_KEY: string;
+    readonly STRIPE_WEBHOOK_SECRET: string;
+    readonly STRIPE_PRICE_ID_PRO: string;
+    readonly SENTRY_DSN: string;
+    readonly SENTRY_RELEASE: string;
+    readonly DATADOG_API_KEY: string;
+    readonly DATADOG_APP_KEY: string;
+    readonly ENABLE_SEMANTIC_CACHE: boolean;
+    readonly ENABLE_RATE_LIMITING: boolean;
+    readonly ENABLE_CIRCUIT_BREAKER: boolean;
+};
+//# sourceMappingURL=config.d.ts.map

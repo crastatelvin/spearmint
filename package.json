@@ -1,0 +1,31 @@
+{
+  "name": "spearmint-platform",
+  "private": true,
+  "description": "Production-grade AI product recommendation platform with multi-provider LLM gateway",
+  "version": "1.0.0",
+  "workspaces": [
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=packages/shared && npm run build --workspace=packages/llm-gateway && npm run build --workspace=services/recommendation-api",
+    "dev": "npm run dev --workspace=services/recommendation-api",
+    "start": "npm start --workspace=services/recommendation-api",
+    "test": "npm run test --workspace=services/recommendation-api && npm run test --workspace=packages/llm-gateway",
+    "test:watch": "npm run test:watch --workspace=services/recommendation-api",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit -p packages/shared/tsconfig.json && tsc --noEmit -p packages/llm-gateway/tsconfig.json && tsc --noEmit -p services/recommendation-api/tsconfig.json",
+    "db:migrate": "npm run db:migrate --workspace=services/recommendation-api",
+    "db:seed": "npm run db:seed --workspace=services/recommendation-api"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0",
+    "eslint": "^9.15.0",
+    "vitest": "^3.0.0",
+    "tsx": "^4.19.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
